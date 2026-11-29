@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4571003867/the-one-that-keeps-you-up-at-night-mug"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4571003867/the-one-that-keeps-you-up-at-night-mug"
 etsy_listing_id: "4571003867"
 short_description: "A ceramic trail-cam mug with a monster whitetail inside a vintage cam frame: GPS, temp, moon phase, warm hunter tones. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

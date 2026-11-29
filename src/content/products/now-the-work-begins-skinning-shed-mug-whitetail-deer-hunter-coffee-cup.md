@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579271905/now-the-work-begins-skinning-shed-mug"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579271905/now-the-work-begins-skinning-shed-mug"
 etsy_listing_id: "4579271905"
 short_description: "A skinning-shed mug: lantern-lit shed, hanging whitetail, weathered barnwood signage, brush-drip lettering. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

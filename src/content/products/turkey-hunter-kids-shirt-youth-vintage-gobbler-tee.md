@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4565641260/turkey-hunter-kids-shirt-youth-wild"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4565641260/turkey-hunter-kids-shirt-youth-wild"
 etsy_listing_id: "4565641260"
 short_description: "A youth wild turkey tee with a vintage gobbler illustration on soft midweight cotton. Free shipping from our Etsy shop."
 product_features:

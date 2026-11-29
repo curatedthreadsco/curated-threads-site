@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4506744768/whitetail-american-flag-one-nation-under"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4506744768/whitetail-american-flag-one-nation-under"
 etsy_listing_id: "4506744768"
 short_description: "This tee puts faith, flag, and field on one chest. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579315075/more-than-a-hunt-legacy-mug-father-son"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579315075/more-than-a-hunt-legacy-mug-father-son"
 etsy_listing_id: "4579315075"
 short_description: "A generational deer-camp mug: mentor and young hunter walking into the timber, whitetail watching from the tree line, weathered timber lettering. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

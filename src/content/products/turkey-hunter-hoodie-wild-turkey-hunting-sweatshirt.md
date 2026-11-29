@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4565666579/turkey-hunter-hoodie-wild-turkey-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4565666579/turkey-hunter-hoodie-wild-turkey-hunting"
 etsy_listing_id: "4565666579"
 short_description: "Predawn calls, cold coffee in the vest pocket, and the long walk in before first light, this hoodie was made for that exact routine. Free shipping from our Etsy shop."
 product_features:

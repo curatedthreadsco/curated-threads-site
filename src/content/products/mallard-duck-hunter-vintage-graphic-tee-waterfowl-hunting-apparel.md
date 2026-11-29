@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4491312304/mallard-duck-hunter-vintage-graphic-tee"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4491312304/mallard-duck-hunter-vintage-graphic-tee"
 etsy_listing_id: "4491312304"
 short_description: "This Duck Hunter tee is built for the ones who are up before the marsh wakes up, the early risers who know the sound of wings before they ever see them."
 product_features:

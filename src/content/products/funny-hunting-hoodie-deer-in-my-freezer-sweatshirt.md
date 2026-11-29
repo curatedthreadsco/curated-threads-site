@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4544631851/funny-hunting-hoodie-deer-in-my-freezer"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4544631851/funny-hunting-hoodie-deer-in-my-freezer"
 etsy_listing_id: "4544631851"
 short_description: "Every deer hunter has heard some version of the joke: fitness is measured in pounds of venison, not miles on a treadmill. Free shipping from our Etsy shop."
 product_features:

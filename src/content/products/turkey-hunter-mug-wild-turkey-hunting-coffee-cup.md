@@ -4,7 +4,7 @@ category: hunting
 product_type: "mug-11oz"
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4536808052/turkey-hunter-mug-wild-turkey-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4536808052/turkey-hunter-mug-wild-turkey-hunting"
 etsy_listing_id: "4536808052"
 short_description: "Warm autumn tones and a strutting gobbler bring this mug to life, with a shotgun leaned in the tall grass and rustic hunter-orange lettering that gives it…"
 product_features:

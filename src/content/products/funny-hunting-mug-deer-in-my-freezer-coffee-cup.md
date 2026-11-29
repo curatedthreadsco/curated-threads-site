@@ -4,7 +4,7 @@ category: hunting
 product_type: "mug-11oz"
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4536801290/funny-hunting-mug-deer-in-my-freezer"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4536801290/funny-hunting-mug-deer-in-my-freezer"
 etsy_listing_id: "4536801290"
 short_description: "Every deer hunter has heard some version of the joke: fitness is measured in pounds of venison, not miles on a treadmill. Free shipping from our Etsy shop."
 product_features:

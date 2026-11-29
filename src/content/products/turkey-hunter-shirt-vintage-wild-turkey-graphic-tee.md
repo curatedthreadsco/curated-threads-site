@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4472578733/turkey-hunter-shirt-vintage-wild-turkey"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4472578733/turkey-hunter-shirt-vintage-wild-turkey"
 etsy_listing_id: "4472578733"
 short_description: "There is a look to this tee that says the wearer was up before the alarm, patient in the blind, and knows exactly what it takes to earn a shot."
 product_features:

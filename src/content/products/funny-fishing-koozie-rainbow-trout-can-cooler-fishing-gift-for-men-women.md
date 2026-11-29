@@ -4,7 +4,7 @@ category: fishing
 product_type: "can-cooler"
 list_price: 15.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4498023991/funny-fishing-koozie-rainbow-trout"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4498023991/funny-fishing-koozie-rainbow-trout"
 etsy_listing_id: "4498023991"
 short_description: "This trout koozie is built for that first cold one after a long morning of casting. Free shipping from our Etsy shop."
 product_features:

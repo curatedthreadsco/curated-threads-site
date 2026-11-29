@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4561464328/geometric-whitetail-buck-hoodie"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4561464328/geometric-whitetail-buck-hoodie"
 etsy_listing_id: "4561464328"
 short_description: "A boldly illustrated geometric buck with clean faceted lines on a warm 8 oz cotton-poly fleece hoodie, made for cabin evenings and long weekends off the grid. Free shipping from our Etsy shop."
 product_features:

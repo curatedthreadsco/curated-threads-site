@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4564662636/born-to-hunt-youth-shirt-kids-hound-dog"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4564662636/born-to-hunt-youth-shirt-kids-hound-dog"
 etsy_listing_id: "4564662636"
 short_description: "A youth Born to Hunt tee with a bold Walker, Plott, and Black and Tan hound scene on soft midweight cotton. Free shipping from our Etsy shop."
 product_features:

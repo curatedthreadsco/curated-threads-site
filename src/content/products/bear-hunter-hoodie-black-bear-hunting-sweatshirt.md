@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4548034576/bear-hunter-hoodie-black-bear-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4548034576/bear-hunter-hoodie-black-bear-hunting"
 etsy_listing_id: "4548034576"
 short_description: "Cold mountain mornings, the bay of a hound on a hot track, and the walk out with a story worth telling. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4548017214/youth-bear-hunter-shirt-kids-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4548017214/youth-bear-hunter-shirt-kids-hunting"
 etsy_listing_id: "4548017214"
 short_description: "For the young hunter who is already asking when opening day is and how many days until deer camp. Free shipping from our Etsy shop."
 product_features:

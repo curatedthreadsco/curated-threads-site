@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579239330/hunt-em-up-deer-dog-hunting-tee-dog"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579239330/hunt-em-up-deer-dog-hunting-tee-dog"
 etsy_listing_id: "4579239330"
 short_description: "A dog-hunt tee: a whitetail buck on the run, a full pack of hounds hot on the trail, weathered timber lettering. Free shipping from our Etsy shop."
 product_features:

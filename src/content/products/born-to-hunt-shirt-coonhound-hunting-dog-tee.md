@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4561457230/born-to-hunt-shirt-coonhound-hunting-dog"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4561457230/born-to-hunt-shirt-coonhound-hunting-dog"
 etsy_listing_id: "4561457230"
 short_description: "A bold Walker, Plott, and Black and Tan hound scene on soft 100% cotton for cold autumn mornings on the ridge. Free shipping from our Etsy shop."
 product_features:

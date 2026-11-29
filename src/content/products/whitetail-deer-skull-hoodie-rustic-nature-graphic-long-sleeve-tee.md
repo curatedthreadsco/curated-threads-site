@@ -5,7 +5,7 @@ product_type: hoodie
 list_price: 49.99
 sale_price: 29.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4389237056/rustic-whitetail-deer-skull-hoodie"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4389237056/rustic-whitetail-deer-skull-hoodie"
 etsy_listing_id: "4389237056"
 short_description: "A bold golden deer skull, full rack and clean detail, sits centered on the chest of this hooded long-sleeve tee. Free shipping from our Etsy shop."
 product_features:

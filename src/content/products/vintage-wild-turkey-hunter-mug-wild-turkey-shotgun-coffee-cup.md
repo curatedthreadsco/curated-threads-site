@@ -4,7 +4,7 @@ category: hunting
 product_type: "mug-11oz"
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4536796405/vintage-wild-turkey-hunter-mug-wild"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4536796405/vintage-wild-turkey-hunter-mug-wild"
 etsy_listing_id: "4536796405"
 short_description: "A strutting gobbler and a shotgun leaned in the tall grass anchor this mug's vintage-style artwork, rendered in warm autumn tones with rustic…"
 product_features:

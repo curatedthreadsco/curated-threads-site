@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4570410087/ruttin-buck-hitlist-shirt-whitetail-deer"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4570410087/ruttin-buck-hitlist-shirt-whitetail-deer"
 etsy_listing_id: "4570410087"
 short_description: "A whitetail wanted-poster tee: hero buck front and center, three named target bucks pinned alongside, weathered wood-grain framing. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4588657070/run-the-line-fur-trapper-tee-trapline"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4588657070/run-the-line-fur-trapper-tee-trapline"
 etsy_listing_id: "4588657070"
 short_description: "A fur trapper tee with a bearded woodsman hauling pelts across the snowpack, cold sunset through pines, foot trap in the foreground. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4598038788/walleye-chasing-mud-rockets-tee-night"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4598038788/walleye-chasing-mud-rockets-tee-night"
 etsy_listing_id: "4598038788"
 short_description: "A walleye tee: a trophy marble eye rolling at the surface under a full moon, lantern-lit boat in the distance, weathered Chasing Mud Rockets banner. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4548819272/youth-buck-hunter-shirt-kids-deer"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4548819272/youth-buck-hunter-shirt-kids-deer"
 etsy_listing_id: "4548819272"
 short_description: "Youth Buck Hunter Shirt. A kids' t-shirt and a great gift for the young hunter in your life. Free shipping from our Etsy shop."
 product_features:

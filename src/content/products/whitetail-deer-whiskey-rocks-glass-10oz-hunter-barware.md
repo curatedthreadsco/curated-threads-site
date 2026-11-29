@@ -4,7 +4,7 @@ category: hunting
 product_type: "whiskey-glass"
 list_price: 24.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4389306103/rustic-whitetail-deer-whiskey-glass"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4389306103/rustic-whitetail-deer-whiskey-glass"
 etsy_listing_id: "4389306103"
 short_description: "This 10oz rocks glass wraps a detailed rustic deer design around durable, clear tempered glass, combining rugged charm with a little timeless elegance."
 product_features:

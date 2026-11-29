@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4592912740/turkey-hunter-tee-spring-gobbler-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4592912740/turkey-hunter-tee-spring-gobbler-hunting"
 etsy_listing_id: "4592912740"
 short_description: "A spring gobbler tee: a longbeard in full strut flanked by hens through fall color, camo-filled timber lettering wrapping the scene. Free shipping from our Etsy shop."
 product_features:

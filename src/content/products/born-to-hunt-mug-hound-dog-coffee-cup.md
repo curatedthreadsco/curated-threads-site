@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4564666094/born-to-hunt-mug-hound-dog-coffee-cup"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4564666094/born-to-hunt-mug-hound-dog-coffee-cup"
 etsy_listing_id: "4564666094"
 short_description: "A glossy ceramic mug with the Born to Hunt hound scene, sized for camp coffee before the truck rolls out. Available in 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

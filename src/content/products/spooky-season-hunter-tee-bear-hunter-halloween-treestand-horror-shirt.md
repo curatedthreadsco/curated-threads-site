@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4607144096/spooky-season-hunter-tee-bear-hunter"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4607144096/spooky-season-hunter-tee-bear-hunter"
 etsy_listing_id: "4607144096"
 short_description: "A Halloween hunting tee: a treestand hunter's flashlight catching the red eye-shine of a black bear in the dark timber, a 12-point whitetail skull crowning the scene under horror-style Spooky Season lettering. Free shipping from our Etsy shop."
 product_features:

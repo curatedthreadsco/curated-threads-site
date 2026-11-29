@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4597710542/if-its-brown-its-down-whitetail-hunter"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4597710542/if-its-brown-its-down-whitetail-hunter"
 etsy_listing_id: "4597710542"
 short_description: "A whitetail hunting tee: a heavy-horned buck on a rocky outcrop at sunrise over a river valley, with camo-pattern If It's Brown, It's Down lettering. Free shipping from our Etsy shop."
 product_features:

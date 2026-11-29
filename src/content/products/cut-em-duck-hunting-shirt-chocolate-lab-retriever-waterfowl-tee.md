@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4570257891/cut-em-duck-hunting-shirt-chocolate-lab"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4570257891/cut-em-duck-hunting-shirt-chocolate-lab"
 etsy_listing_id: "4570257891"
 short_description: "A chocolate lab breaking through the cattails with a drake mallard, cabin on the far shore, warm sunset tones. Free shipping from our Etsy shop."
 product_features:

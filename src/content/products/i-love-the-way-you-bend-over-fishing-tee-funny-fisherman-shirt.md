@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4597613985/i-love-the-way-you-bend-over-fishing-tee"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4597613985/i-love-the-way-you-bend-over-fishing-tee"
 etsy_listing_id: "4597613985"
 short_description: "A fishing tee: angler fighting a fish off the bow at golden hour, cypress and marsh grass, weathered I Love The Way You Bend Over lettering. Free shipping from our Etsy shop."
 product_features:

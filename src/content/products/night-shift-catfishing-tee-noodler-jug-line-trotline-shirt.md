@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4588542763/night-shift-catfishing-tee-noodler-jug"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4588542763/night-shift-catfishing-tee-noodler-jug"
 etsy_listing_id: "4588542763"
 short_description: "A night-fishing catfish tee: plaid-clad catfisher horsing a trophy flathead out of moonlit shallows, lantern burning on the bank. Free shipping from our Etsy shop."
 product_features:

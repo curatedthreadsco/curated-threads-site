@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4598010439/red-on-the-flats-redfish-fishing-tee"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4598010439/red-on-the-flats-redfish-fishing-tee"
 etsy_listing_id: "4598010439"
 short_description: "A redfish tee: a bull red exploding sideways through shallow water, mangroves and a flats skiff on the horizon, weathered Tails Up. Drag Screaming. banner. Free shipping from our Etsy shop."
 product_features:

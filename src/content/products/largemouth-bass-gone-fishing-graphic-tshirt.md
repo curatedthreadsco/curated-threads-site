@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4498041335/gone-fishing-bass-graphic-tee-vintage"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4498041335/gone-fishing-bass-graphic-tee-vintage"
 etsy_listing_id: "4498041335"
 short_description: "Some weekends get planned entirely around the water, and this Gone Fishing tee is made for exactly that mindset. Free shipping from our Etsy shop."
 product_features:

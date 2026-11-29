@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4570939104/no-braggin-til-youre-draggin-shirt-bow"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4570939104/no-braggin-til-youre-draggin-shirt-bow"
 etsy_listing_id: "4570939104"
 short_description: "A bow hunter tee at full draw with a whitetail broadside in the tall grass, framed by antlers and crossed arrows. Free shipping from our Etsy shop."
 product_features:

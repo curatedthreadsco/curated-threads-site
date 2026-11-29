@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4389278330/rustic-whitetail-buck-t-shirt-deer"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4389278330/rustic-whitetail-buck-t-shirt-deer"
 etsy_listing_id: "4389278330"
 short_description: "For the hunter who dropped their target buck and can't wait to tell everybody at deer camp about it, this Big Buck Down tee features a bold, detailed whitetail illustration with a proud rack, paired with rugged camo-pattern lettering that reads like a campfire brag and a grin. Free shipping from our Etsy shop."
 product_features:

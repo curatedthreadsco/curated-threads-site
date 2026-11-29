@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4565598414/rise-early-hunt-hard-kids-shirt-chase"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4565598414/rise-early-hunt-hard-kids-shirt-chase"
 etsy_listing_id: "4565598414"
 short_description: "A youth Rise Early Hunt Hard pheasant tee with a vintage upland scene on soft midweight cotton. Free shipping from our Etsy shop."
 product_features:

@@ -5,7 +5,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4548032023/whitetail-hunter-hoodie-deer-buck"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4548032023/whitetail-hunter-hoodie-deer-buck"
 etsy_listing_id: "4548032023"
 short_description: "A whitetail buck emerging from first-light timber on a warm 8 oz cotton-poly fleece hoodie — the moment every hunter earns one sit at a time. Free shipping from our Etsy shop."
 product_features:

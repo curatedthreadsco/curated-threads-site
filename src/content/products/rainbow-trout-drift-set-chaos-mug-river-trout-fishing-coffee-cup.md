@@ -4,7 +4,7 @@ category: fishing
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4598162256/rainbow-trout-drift-set-chaos-mug-river"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4598162256/rainbow-trout-drift-set-chaos-mug-river"
 etsy_listing_id: "4598162256"
 short_description: "A ceramic rainbow trout mug: a leaping trophy rainbow with the pink stripe lit by last light, mountain river scene, weathered Drift, Set, Chaos lettering. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

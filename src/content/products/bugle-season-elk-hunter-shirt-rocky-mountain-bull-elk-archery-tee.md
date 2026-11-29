@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4574605322/bugle-season-elk-hunter-shirt-rocky"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4574605322/bugle-season-elk-hunter-shirt-rocky"
 etsy_listing_id: "4574605322"
 short_description: "A high-country elk hunt tee: a bull mid-bugle, a hunter with a loaded pack silhouetted against the treeline, warm autumn tones. Free shipping from our Etsy shop."
 product_features:

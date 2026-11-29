@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579388210/bow-hunters-are-a-different-breed-tree"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579388210/bow-hunters-are-a-different-breed-tree"
 etsy_listing_id: "4579388210"
 short_description: "A bow-hunt tee: camo bow hunter at full draw from an elevated stand, whitetail at the meadow edge, framed by antlers and broadheads. Free shipping from our Etsy shop."
 product_features:

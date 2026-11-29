@@ -4,7 +4,7 @@ category: hunting
 product_type: "mug-11oz"
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4536888421/bear-hunter-mug-black-bear-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4536888421/bear-hunter-mug-black-bear-hunting"
 etsy_listing_id: "4536888421"
 short_description: "Cold mountain mornings and the bay of a hound on a hot track come to mind with this bear hunter mug. Free shipping from our Etsy shop."
 product_features:

@@ -24,6 +24,7 @@ const GOOGLE_CATEGORY = {
   tee: 'Apparel & Accessories > Clothing > Shirts & Tops',
   'tank-top': 'Apparel & Accessories > Clothing > Shirts & Tops',
   hoodie: 'Apparel & Accessories > Clothing > Shirts & Tops',
+  crewneck: 'Apparel & Accessories > Clothing > Shirts & Tops',
   'mug-11oz': 'Home & Garden > Kitchen & Dining > Tableware > Drinkware > Coffee & Tea Cups',
   'mug-15oz': 'Home & Garden > Kitchen & Dining > Tableware > Drinkware > Coffee & Tea Cups',
   'tumbler-22oz': 'Home & Garden > Kitchen & Dining > Tableware > Drinkware > Tumblers',
@@ -44,6 +45,7 @@ const FB_CATEGORY = {
   tee: 'Clothing & Accessories > Clothing',
   'tank-top': 'Clothing & Accessories > Clothing',
   hoodie: 'Clothing & Accessories > Clothing',
+  crewneck: 'Clothing & Accessories > Clothing',
   'mug-11oz': 'Home & Garden > Kitchen & Dining',
   'mug-15oz': 'Home & Garden > Kitchen & Dining',
   'tumbler-22oz': 'Home & Garden > Kitchen & Dining',
@@ -58,12 +60,13 @@ const FB_CATEGORY = {
   'wall-canvas': 'Home & Garden',
 };
 
-const APPAREL_TYPES = new Set(['tee', 'tank-top', 'hoodie']);
+const APPAREL_TYPES = new Set(['tee', 'tank-top', 'hoodie', 'crewneck']);
 
 const MATERIAL_BY_TYPE = {
   tee: 'cotton',
   'tank-top': 'cotton',
   hoodie: 'cotton-polyester blend',
+  crewneck: 'cotton-polyester blend',
   'mug-11oz': 'ceramic',
   'mug-15oz': 'ceramic',
   'tumbler-22oz': 'stainless steel',

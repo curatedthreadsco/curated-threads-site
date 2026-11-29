@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4533036891/hook-line-and-sinker-blue-marlin-fishing"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4533036891/hook-line-and-sinker-blue-marlin-fishing"
 etsy_listing_id: "4533036891"
 short_description: "Hook, Line, and Sinker captures the feeling of early morning light on the bow: slow, steady, and full of the promise of a good fight. Free shipping from our Etsy shop."
 product_features:

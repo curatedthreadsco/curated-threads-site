@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4598128841/rainbow-trout-drift-set-chaos-tee-river"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4598128841/rainbow-trout-drift-set-chaos-tee-river"
 etsy_listing_id: "4598128841"
 short_description: "A rainbow trout tee: a leaping trophy rainbow with the pink stripe lit by last light, mountain river scene, weathered Drift, Set, Chaos lettering. Free shipping from our Etsy shop."
 product_features:

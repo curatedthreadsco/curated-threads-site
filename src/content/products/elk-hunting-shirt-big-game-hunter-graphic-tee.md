@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4544192063/elk-hunting-shirt-big-game-hunter"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4544192063/elk-hunting-shirt-big-game-hunter"
 etsy_listing_id: "4544192063"
 short_description: "This big game hunter tee is for the one who chases bugles at first light and lives for the pack-out. Free shipping from our Etsy shop."
 product_features:

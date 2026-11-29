@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4536901418/bear-hunter-shirt-black-bear-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4536901418/bear-hunter-shirt-black-bear-hunting"
 etsy_listing_id: "4536901418"
 short_description: "This bear hunter tee is built for the one who follows the hounds up the mountain and lives for the bay of a treed bear. Free shipping from our Etsy shop."
 product_features:

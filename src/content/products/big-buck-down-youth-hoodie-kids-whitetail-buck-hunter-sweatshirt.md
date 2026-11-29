@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 31.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4564656809/big-buck-down-whitetail-deer-youth"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4564656809/big-buck-down-whitetail-deer-youth"
 etsy_listing_id: "4564656809"
 short_description: "A youth Big Buck Down hoodie with a bold whitetail illustration and campfire-brag lettering, built for chilly opening-day mornings. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4607159172/turkey-hunter-hoodie-spring-gobbler"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4607159172/turkey-hunter-hoodie-spring-gobbler"
 etsy_listing_id: "4607159172"
 short_description: "A spring gobbler hoodie: a longbeard in full strut flanked by hens through fall color, camo-filled timber lettering wrapping the scene. 8 oz cotton-poly fleece. Free shipping from our Etsy shop."
 product_features:

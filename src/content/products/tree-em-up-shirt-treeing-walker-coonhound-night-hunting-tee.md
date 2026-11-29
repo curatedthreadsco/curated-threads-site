@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4570288416/tree-em-up-shirt-treeing-walker"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4570288416/tree-em-up-shirt-treeing-walker"
 etsy_listing_id: "4570288416"
 short_description: "A moonlit night-hunt scene: a treeing walker baying at the base of an old oak with the coon holding tight in the branches. Free shipping from our Etsy shop."
 product_features:

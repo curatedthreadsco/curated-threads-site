@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4588621005/hard-water-season-ice-fishing-tee"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4588621005/hard-water-season-ice-fishing-tee"
 etsy_listing_id: "4588621005"
 short_description: "An ice-fishing tee: trophy walleye breaching the hole, weathered shanty glowing warm, tip-up flag snapping red against the snow. Free shipping from our Etsy shop."
 product_features:

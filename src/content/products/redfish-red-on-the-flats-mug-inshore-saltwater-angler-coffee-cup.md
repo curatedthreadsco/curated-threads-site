@@ -4,7 +4,7 @@ category: fishing
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4598092597/redfish-fishing-red-on-the-flats-mug"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4598092597/redfish-fishing-red-on-the-flats-mug"
 etsy_listing_id: "4598092597"
 short_description: "A ceramic redfish mug: a bull red exploding sideways through shallow water, mangroves and a flats skiff on the horizon, weathered Tails Up. Drag Screaming. banner. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

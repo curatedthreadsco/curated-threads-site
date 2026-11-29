@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 31.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4545297819/youth-bear-hunter-hoodie-kids-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4545297819/youth-bear-hunter-hoodie-kids-hunting"
 etsy_listing_id: "4545297819"
 short_description: "For the young hunter who is already asking when opening day is and how many days until bear camp. Free shipping from our Etsy shop."
 product_features:

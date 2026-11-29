@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4597729636/north-american-beaver-hunter-mug-some"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4597729636/north-american-beaver-hunter-mug-some"
 etsy_listing_id: "4597729636"
 short_description: "A ceramic beaver hunter mug: swamp scene with a mature beaver on his dam, cattails, pines, and a weathered Some Chase Racks I Chase Tail banner. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4506843605/whitetail-fitness-deer-in-my-freezer"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4506843605/whitetail-fitness-deer-in-my-freezer"
 etsy_listing_id: "4506843605"
 short_description: "This one is built to get a laugh. A muscular buck in sunglasses curls a dumbbell in front of a rustic freezer, with YEAH, I'M INTO FITNESS... Free shipping from our Etsy shop."
 product_features:

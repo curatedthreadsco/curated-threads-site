@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4538989199/pheasant-hunting-shirt-upland-bird"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4538989199/pheasant-hunting-shirt-upland-bird"
 etsy_listing_id: "4538989199"
 short_description: "The wind at your back, the pointer locked up, and a rooster bursting from the grass in a rush of wings, this tee puts that whole scene on the chest."
 product_features:

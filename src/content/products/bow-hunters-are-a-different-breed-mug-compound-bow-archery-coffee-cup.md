@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579734297/bow-hunters-are-a-different-breed"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579734297/bow-hunters-are-a-different-breed"
 etsy_listing_id: "4579734297"
 short_description: "A ceramic mug with the Different Breed archery scene: archer at full draw with a compound bow, framed by antlers, broadheads, and a European skull mount. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

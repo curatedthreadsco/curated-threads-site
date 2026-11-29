@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4571022520/follow-the-blood-mug-whitetail-deer-bow"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4571022520/follow-the-blood-mug-whitetail-deer-bow"
 etsy_listing_id: "4571022520"
 short_description: "A ceramic mug with the Follow The Blood tracking scene, a mature buck emerging from the mist framed by a crossed antler mark. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

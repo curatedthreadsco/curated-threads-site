@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4571012034/on-point-pheasant-hunting-mug-german"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4571012034/on-point-pheasant-hunting-mug-german"
 etsy_listing_id: "4571012034"
 short_description: "A ceramic mug with the On Point upland scene: a German shorthaired pointer locked on a rooster pheasant breaking cover in warm sunrise light. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

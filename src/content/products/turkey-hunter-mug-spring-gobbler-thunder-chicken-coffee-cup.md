@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4592902837/turkey-hunter-mug-spring-gobbler-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4592902837/turkey-hunter-mug-spring-gobbler-hunting"
 etsy_listing_id: "4592902837"
 short_description: "A ceramic turkey hunting mug: a longbeard in full strut flanked by hens, camo-filled timber lettering wrapping the scene. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

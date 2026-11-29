@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4588525452/river-giants-catfishing-tee-catfish"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4588525452/river-giants-catfishing-tee-catfish"
 etsy_listing_id: "4588525452"
 short_description: "A catfish hero tee: trophy cat exploding out of the water at sunset, lone angler on the boat with rod bent to the cork, drag screaming into the dusk. Free shipping from our Etsy shop."
 product_features:

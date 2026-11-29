@@ -4,7 +4,7 @@ category: fishing
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4597704907/i-love-the-way-you-bend-over-fishing-mug"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4597704907/i-love-the-way-you-bend-over-fishing-mug"
 etsy_listing_id: "4597704907"
 short_description: "A ceramic fishing mug: angler fighting a fish off the bow at golden hour, cypress and marsh grass, weathered I Love The Way You Bend Over lettering. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

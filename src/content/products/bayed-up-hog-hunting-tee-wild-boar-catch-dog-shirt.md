@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4588610773/bayed-up-hog-hunting-tee-wild-boar-catch"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4588610773/bayed-up-hog-hunting-tee-wild-boar-catch"
 etsy_listing_id: "4588610773"
 short_description: "A hog-hunt tee: tusked wild boar bayed up in the brush, full pack of hog dogs and a catch dog pinned to the shoulder, cedar brake framing the standoff. Free shipping from our Etsy shop."
 product_features:

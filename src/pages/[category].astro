@@ -40,7 +40,7 @@ const cupTypes = new Set([
 const sectionOf = (p: { data: { product_type: string; youth: boolean } }): Section => {
   if (p.data.youth) return 'youth';
   if (p.data.product_type === 'tee' || p.data.product_type === 'tank-top') return 'tees';
-  if (p.data.product_type === 'hoodie') return 'hoodies';
+  if (p.data.product_type === 'hoodie' || p.data.product_type === 'crewneck') return 'hoodies';
   if (cupTypes.has(p.data.product_type)) return 'cups';
   return 'accessories';
 };

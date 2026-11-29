@@ -4,7 +4,7 @@ category: hunting
 product_type: "mug-11oz"
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4542995296/whitetail-deer-hunter-mug-deer-hunter"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4542995296/whitetail-deer-hunter-mug-deer-hunter"
 etsy_listing_id: "4542995296"
 short_description: "There is a certain kind of morning this mug was made for: frost on the windshield, coffee steaming in the truck, the walk down the trail before first light."
 product_features:

@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4498022708/funny-fishing-shirt-rainbow-trout-fly"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4498022708/funny-fishing-shirt-rainbow-trout-fly"
 etsy_listing_id: "4498022708"
 short_description: "Some people need an alarm clock. Others just need to know the river opens at first light. Free shipping from our Etsy shop."
 product_features:

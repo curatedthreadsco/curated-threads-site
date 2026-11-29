@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4565584688/duck-hunter-youth-shirt-kids-waterfowl"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4565584688/duck-hunter-youth-shirt-kids-waterfowl"
 etsy_listing_id: "4565584688"
 short_description: "A youth waterfowl mallard tee with a rich duck-blind scene on soft midweight cotton. Free shipping from our Etsy shop."
 product_features:

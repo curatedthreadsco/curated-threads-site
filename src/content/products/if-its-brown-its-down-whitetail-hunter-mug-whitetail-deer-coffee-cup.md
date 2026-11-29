@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4597697763/if-its-brown-its-down-whitetail-hunter-mug"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4597697763/if-its-brown-its-down-whitetail-hunter-mug"
 etsy_listing_id: "4597697763"
 short_description: "A ceramic whitetail hunting mug: a heavy-horned buck on a rocky outcrop at sunrise over a river valley, with weathered timber If It's Brown, It's Down lettering. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

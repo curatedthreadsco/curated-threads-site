@@ -6,7 +6,7 @@ extra_categories:
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4548701603/curated-threads-outdoors-hoodie-mountain"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4548701603/curated-threads-outdoors-hoodie-mountain"
 etsy_listing_id: "4548701603"
 short_description: "The Curated Threads Outdoors hoodie carries a small chest emblem and a detailed back-print landscape for the folks who chase rivers, ridges, and campfire smoke. Free shipping from our Etsy shop."
 product_features:

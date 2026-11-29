@@ -4,7 +4,7 @@ category: fishing
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4498838527/largemouth-bass-fishing-graphic-tshirt"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4498838527/largemouth-bass-fishing-graphic-tshirt"
 etsy_listing_id: "4498838527"
 short_description: "There is a quiet thrill in a line going tight at first light, and this Hook, Line, and Sinker tee captures exactly that. Free shipping from our Etsy shop."
 product_features:

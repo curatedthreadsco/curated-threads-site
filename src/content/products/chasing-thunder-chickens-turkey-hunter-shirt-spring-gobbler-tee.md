@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4570350291/chasing-thunder-chickens-turkey-hunter"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4570350291/chasing-thunder-chickens-turkey-hunter"
 etsy_listing_id: "4570350291"
 short_description: "A spring gobbler tee: a strutting tom on the rock ridge and a hunter working a call in the sunset light. Free shipping from our Etsy shop."
 product_features:

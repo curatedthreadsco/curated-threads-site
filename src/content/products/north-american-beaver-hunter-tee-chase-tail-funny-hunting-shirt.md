@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4596431705/north-american-beaver-hunter-tee-some"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4596431705/north-american-beaver-hunter-tee-some"
 etsy_listing_id: "4596431705"
 short_description: "A tongue-in-cheek beaver hunter tee: swamp scene, cattails, and a weathered Some Chase Racks, I Chase Tail banner for the hunter with a sense of humor. Free shipping from our Etsy shop."
 product_features:

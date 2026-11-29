@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 31.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4552282900/youth-buck-hunter-hoodie-kids-deer"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4552282900/youth-buck-hunter-hoodie-kids-deer"
 etsy_listing_id: "4552282900"
 short_description: "Youth Buck Hunter Hoodie. A kids' hoodie and a great gift for the young hunter in your life. Free shipping from our Etsy shop."
 product_features:

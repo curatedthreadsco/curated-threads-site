@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579378972/bow-hunters-are-a-different-breed"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579378972/bow-hunters-are-a-different-breed"
 etsy_listing_id: "4579378972"
 short_description: "A bow-hunt tee: archer at full draw with a compound bow, whitetail at the timber edge, framed by antlers, broadheads, and a European skull mount. Free shipping from our Etsy shop."
 product_features:

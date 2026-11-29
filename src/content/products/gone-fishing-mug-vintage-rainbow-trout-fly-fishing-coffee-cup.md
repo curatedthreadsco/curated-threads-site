@@ -4,7 +4,7 @@ category: fishing
 product_type: "mug-11oz"
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4543038768/gone-fishing-mug-vintage-rainbow-trout"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4543038768/gone-fishing-mug-vintage-rainbow-trout"
 etsy_listing_id: "4543038768"
 short_description: "Slow mornings before the river call for a mug that fits right in with the flies, the compass, and the last unfinished cup of coffee. Free shipping from our Etsy shop."
 product_features:

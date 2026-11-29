@@ -6,6 +6,7 @@ const category = z.enum(['hunting', 'fishing']);
 const productType = z.enum([
   'tee',
   'hoodie',
+  'crewneck',
   'tank-top',
   'mug-11oz',
   'mug-15oz',

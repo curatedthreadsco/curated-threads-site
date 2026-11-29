@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579169284/now-the-work-begins-skinning-shed"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579169284/now-the-work-begins-skinning-shed"
 etsy_listing_id: "4579169284"
 short_description: "A skinning-shed tee: lantern-lit shed, hanging whitetail, weathered barnwood signage, brush-drip lettering. Free shipping from our Etsy shop."
 product_features:

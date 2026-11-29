@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4564650711/big-buck-down-whitetail-deer-youth-shirt"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4564650711/big-buck-down-whitetail-deer-youth-shirt"
 etsy_listing_id: "4564650711"
 short_description: "A youth Big Buck Down tee with a bold whitetail illustration and campfire-brag lettering on soft midweight cotton. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4588645164/gator-country-alligator-hunting-tee"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4588645164/gator-country-alligator-hunting-tee"
 etsy_listing_id: "4588645164"
 short_description: "A bayou gator-hunt tee: full moon over cypress, bull gator sliding through black water, airboat spotlight cutting the mist. Free shipping from our Etsy shop."
 product_features:

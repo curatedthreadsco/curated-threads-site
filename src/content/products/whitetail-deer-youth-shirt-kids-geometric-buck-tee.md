@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4564618585/whitetail-deer-youth-shirt-kids"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4564618585/whitetail-deer-youth-shirt-kids"
 etsy_listing_id: "4564618585"
 short_description: "A youth geometric whitetail buck tee with clean faceted lines on soft midweight cotton, made for young nature lovers. Free shipping from our Etsy shop."
 product_features:

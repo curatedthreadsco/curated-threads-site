@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579264647/more-than-a-hunt-legacy-tee-father-son"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579264647/more-than-a-hunt-legacy-tee-father-son"
 etsy_listing_id: "4579264647"
 short_description: "A generational deer-camp tee: mentor and young hunter walking into the timber, whitetail watching from the tree line, weathered timber lettering. Free shipping from our Etsy shop."
 product_features:

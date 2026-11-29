@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4548075518/pheasant-hunting-hoodie-upland-bird"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4548075518/pheasant-hunting-hoodie-upland-bird"
 etsy_listing_id: "4548075518"
 short_description: "Frost on the CRP, a pointer locked up hard, and a rooster busting from the grass in a rush of wings. Free shipping from our Etsy shop."
 product_features:

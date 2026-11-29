@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4588490007/high-country-mulie-tee-mule-deer-hunter"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4588490007/high-country-mulie-tee-mule-deer-hunter"
 etsy_listing_id: "4588490007"
 short_description: "A high-country mule deer tee: heavy-horned mulie standing a rocky outcrop at sunrise, lone backcountry hunter working the climb below, snow-capped peaks catching first light. Free shipping from our Etsy shop."
 product_features:

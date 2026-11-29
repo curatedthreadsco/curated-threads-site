@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 31.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4564647958/whitetail-deer-youth-hoodie-kids"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4564647958/whitetail-deer-youth-hoodie-kids"
 etsy_listing_id: "4564647958"
 short_description: "A youth geometric whitetail buck hoodie with clean faceted lines on a warm 8 oz cotton-poly fleece. Free shipping from our Etsy shop."
 product_features:

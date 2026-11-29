@@ -4,7 +4,7 @@ category: hunting
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4561446245/born-to-hunt-hoodie-coonhound-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4561446245/born-to-hunt-hoodie-coonhound-hunting"
 etsy_listing_id: "4561446245"
 short_description: "A bold Walker, Plott, and Black and Tan hound scene on a warm 8 oz cotton-poly fleece hoodie built for cool autumn ridges. Free shipping from our Etsy shop."
 product_features:

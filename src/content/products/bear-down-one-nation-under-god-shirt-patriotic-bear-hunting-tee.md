@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4511344159/bear-down-one-nation-under-god-shirt"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4511344159/bear-down-one-nation-under-god-shirt"
 etsy_listing_id: "4511344159"
 short_description: "A faith-and-field bear hunter tee: distressed American flag, bold black bear, 'One Nation Under God' lettering, built for the hunter who wears both. Free shipping from our Etsy shop."
 product_features:

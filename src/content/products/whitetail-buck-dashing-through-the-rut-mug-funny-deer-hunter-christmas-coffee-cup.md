@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4603080526/whitetail-buck-dashing-through-the-rut"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4603080526/whitetail-buck-dashing-through-the-rut"
 etsy_listing_id: "4603080526"
 short_description: "A ceramic Christmas deer hunting mug: Santa's sleigh pulled by a team of trophy whitetail bucks with a glowing red-nosed lead buck, weathered Dashing Through The Rut lettering. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

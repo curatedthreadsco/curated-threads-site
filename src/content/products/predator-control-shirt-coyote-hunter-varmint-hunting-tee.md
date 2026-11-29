@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4574727356/predator-control-shirt-coyote-hunter"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4574727356/predator-control-shirt-coyote-hunter"
 etsy_listing_id: "4574727356"
 short_description: "A western coyote-hunt tee: a hunter working the rimrock, a pair of yotes moving across the country below, warm sunset tones. Free shipping from our Etsy shop."
 product_features:

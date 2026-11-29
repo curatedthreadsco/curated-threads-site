@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 21.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4565587109/flush-em-out-kids-shirt-youth-pheasant"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4565587109/flush-em-out-kids-shirt-youth-pheasant"
 etsy_listing_id: "4565587109"
 short_description: "A youth Flush 'Em Out pheasant tee with a bold bird-and-pointer scene on soft midweight cotton. Free shipping from our Etsy shop."
 product_features:

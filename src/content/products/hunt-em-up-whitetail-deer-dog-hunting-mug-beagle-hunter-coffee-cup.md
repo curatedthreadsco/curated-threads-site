@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4579309889/hunt-em-up-whitetail-deer-dog-hunting"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4579309889/hunt-em-up-whitetail-deer-dog-hunting"
 etsy_listing_id: "4579309889"
 short_description: "A dog-hunt mug: a whitetail buck on the run, a full pack of hounds hot on the trail, weathered timber lettering. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4533098568/pheasant-hunting-shirt-for-men-upland"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4533098568/pheasant-hunting-shirt-for-men-upland"
 etsy_listing_id: "4533098568"
 short_description: "Cold mornings, wet boots, and a good dog locked on point, this tee captures that feeling right on the chest. Free shipping from our Etsy shop."
 product_features:

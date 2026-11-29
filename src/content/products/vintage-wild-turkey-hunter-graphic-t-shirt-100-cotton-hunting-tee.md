@@ -4,7 +4,7 @@ category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4472134825/vintage-wild-turkey-hunter-graphic-t"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4472134825/vintage-wild-turkey-hunter-graphic-t"
 etsy_listing_id: "4472134825"
 short_description: "Before the truck door even shuts, this tee sets the tone: a strutting tom rendered beside a worn shotgun in warm, vintage autumn tones, with blocky…"
 product_features:

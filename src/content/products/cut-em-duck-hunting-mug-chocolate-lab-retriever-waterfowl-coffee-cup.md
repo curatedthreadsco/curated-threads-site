@@ -4,7 +4,7 @@ category: hunting
 product_type: mug-11oz
 list_price: 18.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4571004260/cut-em-duck-hunting-mug-chocolate-lab"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4571004260/cut-em-duck-hunting-mug-chocolate-lab"
 etsy_listing_id: "4571004260"
 short_description: "A ceramic mug with a chocolate lab breaking through cattails with a drake mallard, sunrise sky, warm morning tones. 11 oz and 15 oz. Free shipping from our Etsy shop."
 product_features:

@@ -4,7 +4,7 @@ category: fishing
 product_type: hoodie
 list_price: 49.99
 free_shipping: true
-etsy_listing_url: "https://www.etsy.com/listing/4544669732/marlin-fishing-hoodie-deep-sea"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4544669732/marlin-fishing-hoodie-deep-sea"
 etsy_listing_id: "4544669732"
 short_description: "Some mornings start at the marina before the sun is even up, coffee in hand and salt already in the air. Free shipping from our Etsy shop."
 product_features:
