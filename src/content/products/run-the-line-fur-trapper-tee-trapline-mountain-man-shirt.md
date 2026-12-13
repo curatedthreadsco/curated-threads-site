@@ -59,7 +59,7 @@ tags:
   - fur trade shirt
   - christmas gift
   - trapper grandpa
-featured: false
+featured: true
 publish_date: 2026-10-04
 ---
 

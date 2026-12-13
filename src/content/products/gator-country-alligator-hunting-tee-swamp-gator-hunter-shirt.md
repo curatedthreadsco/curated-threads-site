@@ -59,7 +59,7 @@ tags:
   - gator hunt husband
   - airboat hunter
   - bayou hunter tee
-featured: true
+featured: false
 publish_date: 2026-10-04
 ---
 

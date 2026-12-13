@@ -59,7 +59,7 @@ tags:
   - black tan hound tee
   - mens hunting gift
   - christmas gift
-featured: false
+featured: true
 publish_date: 2026-09-03
 ---
 

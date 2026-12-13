@@ -59,7 +59,7 @@ tags:
   - earned not given
   - diy hunter tee
   - mule deer husband
-featured: true
+featured: false
 publish_date: 2026-10-04
 ---
 
