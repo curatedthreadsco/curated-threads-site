@@ -55,6 +55,8 @@
     { "source": "/products/whitetail-deer-hunter-decal-deer-hunter-vinyl-hunting-sticker", "destination": "/hunting", "statusCode": 308 },
     { "source": "/products/whitetail-deer-skull-hoodie-rustic-nature-graphic-long-sleeve-tee", "destination": "/hunting", "statusCode": 308 },
     { "source": "/products/whitetail-deer-hunter-mug-buck-and-rifle-hunting-coffee-cup", "destination": "/hunting", "statusCode": 308 },
-    { "source": "/products/whitetail-deer-hunter-mug-deer-hunter-coffee-cup", "destination": "/hunting", "statusCode": 308 }
+    { "source": "/products/whitetail-deer-hunter-mug-deer-hunter-coffee-cup", "destination": "/hunting", "statusCode": 308 },
+    { "source": "/products/vintage-wild-turkey-hunter-graphic-t-shirt-100-cotton-hunting-tee", "destination": "/hunting", "statusCode": 308 },
+    { "source": "/products/predator-control-coyote-hunting-crewneck-sweatshirt-back-print-varmint-hunter", "destination": "/hunting", "statusCode": 308 }
   ]
 }
