@@ -52,6 +52,9 @@
     { "source": "/products/hunt-life-vinyl-decal-water-resistant-hunting-sticker-outdoor-gear-decor", "destination": "/hunting", "statusCode": 308 },
     { "source": "/products/hunt-life-vinyl-sticker-die-cut-outdoor-decal-adventure-gear-decor", "destination": "/hunting", "statusCode": 308 },
     { "source": "/products/whitetail-buck-decal-mountain-sunrise-deer-hunter-vinyl-sticker", "destination": "/hunting", "statusCode": 308 },
-    { "source": "/products/whitetail-deer-hunter-decal-deer-hunter-vinyl-hunting-sticker", "destination": "/hunting", "statusCode": 308 }
+    { "source": "/products/whitetail-deer-hunter-decal-deer-hunter-vinyl-hunting-sticker", "destination": "/hunting", "statusCode": 308 },
+    { "source": "/products/whitetail-deer-skull-hoodie-rustic-nature-graphic-long-sleeve-tee", "destination": "/hunting", "statusCode": 308 },
+    { "source": "/products/whitetail-deer-hunter-mug-buck-and-rifle-hunting-coffee-cup", "destination": "/hunting", "statusCode": 308 },
+    { "source": "/products/whitetail-deer-hunter-mug-deer-hunter-coffee-cup", "destination": "/hunting", "statusCode": 308 }
   ]
 }

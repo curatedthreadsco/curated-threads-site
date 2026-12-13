@@ -5,8 +5,8 @@ hero_intro: "Once your hunter has three good rifles, a truck full of gear, and e
 featured_products:
   - ruttin-buck-hitlist-mug-whitetail-deer-hunter-wanted-poster-coffee-cup
   - rise-early-hunt-hard-mug
-  - whitetail-deer-hunter-mug-buck-and-rifle-hunting-coffee-cup
-  - whitetail-deer-skull-hoodie-rustic-nature-graphic-long-sleeve-tee
+  - if-its-brown-its-down-whitetail-hunter-mug-whitetail-deer-coffee-cup
+  - bear-hunter-hoodie-black-bear-hunting-sweatshirt
   - mallard-duck-hunter-mug-waterfowl-hunting-coffee-cup
   - vintage-wild-turkey-hunter-mug-wild-turkey-shotgun-coffee-cup
   - bear-hunter-mug-black-bear-hunting-coffee-cup
