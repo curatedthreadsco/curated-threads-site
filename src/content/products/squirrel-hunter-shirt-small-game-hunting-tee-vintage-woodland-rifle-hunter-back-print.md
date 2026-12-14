@@ -1,11 +1,11 @@
 ---
-title: "Squirrel Hunter Shirt, Small Game Hunting Tee, Vintage Woodland Rifle Hunter Graphic Tee, Christmas Gift"
+title: "Squirrel Hunter Shirt, Small Game Hunting Tee, Vintage Woodland Rifle Hunter Graphic Tee, Squirrel Hunting Gift for Dad, Christmas Gift"
 category: hunting
 product_type: tee
 list_price: 28.99
 free_shipping: true
-etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4628557712/squirrel-hunter-shirt-small-game-hunting"
-etsy_listing_id: "4628557712"
+etsy_listing_url: "https://curatedthreadsllc.etsy.com/listing/4639653548/squirrel-hunter-shirt-small-game-hunting"
+etsy_listing_id: "4639653548"
 short_description: "A squirrel hunter back-print tee: a mixed-species trophy badge of fox, gray, black, and red squirrels in an autumn hardwoods scene, weathered timber Squirrel Hunter lettering. Free shipping from our Etsy shop."
 product_features:
   - "Soft medium-weight 100% cotton (180 g/m²) for year-round comfort"
