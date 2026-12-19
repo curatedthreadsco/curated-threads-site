@@ -1,5 +1,5 @@
 ---
-title: "Squirrel Hunter Hoodie, Small Game Hunting Hoodie, Vintage Woodland Rifle Hunter Sweatshirt, Squirrel Hunting Gift for Dad, Christmas Gift"
+title: "Squirrel Hunter Hoodie (Back Print), Small Game Hunting Hoodie, Vintage Hunter Sweatshirt, Squirrel Hunting Gift for Dad, Christmas Gift"
 category: hunting
 product_type: hoodie
 list_price: 49.99

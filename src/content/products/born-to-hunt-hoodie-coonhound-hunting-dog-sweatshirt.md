@@ -1,5 +1,5 @@
 ---
-title: "Born to Hunt Hoodie, Coonhound Hunting Dog Sweatshirt, Walker Plott Black and Tan Hound Gift for Dad, Hunter Birthday Christmas Gift"
+title: "Born to Hunt Hoodie, Hunting Hound Dog Sweatshirt, Walker Plott Black and Tan Hound Gift for Dad, Hunter Birthday Christmas Gift"
 category: hunting
 product_type: hoodie
 list_price: 49.99

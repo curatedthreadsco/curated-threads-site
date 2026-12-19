@@ -1,5 +1,5 @@
 ---
-title: "Rainbow Trout Drift Set Chaos Tee - Back Design, River Trout Fishing Shirt, Trout Angler Gift for Dad Husband Grandpa"
+title: "Rainbow Trout Drift Set Chaos Tee (Back Print), River Trout Fishing Shirt, Trout Angler Gift for Dad Husband Grandpa"
 category: fishing
 product_type: tee
 list_price: 28.99

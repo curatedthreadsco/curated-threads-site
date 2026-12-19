@@ -1,5 +1,5 @@
 ---
-title: "Tree Em Up Hoodie, Treeing Walker Coonhound Night Hunting Hoodie, Coon Hunter Gift for Dad, Houndsman Hunting Birthday Christmas Gift"
+title: "Tree Em Up Coon hunter Hoodie, Treeing Walker Coonhound Night Hunting Hoodie, Coon Hunter Gift for Dad, Hunting Birthday Christmas Gift"
 category: hunting
 product_type: hoodie
 list_price: 49.99

@@ -1,5 +1,5 @@
 ---
-title: "Hunt Em Up Deer Dog Hoodie, Deer Hunting with Hounds Sweatshirt, Whitetail Buck Hunting Hoodie, Hunter Gift for Dad, Christmas Gift"
+title: "Hunt Em Up Deer Dog Hoodie (Back Print), Deer Hunting with Hounds Sweatshirt, Whitetail Buck Hunting Hoodie, Hunter Gift Dad, Christmas Gift"
 category: hunting
 product_type: hoodie
 list_price: 49.99

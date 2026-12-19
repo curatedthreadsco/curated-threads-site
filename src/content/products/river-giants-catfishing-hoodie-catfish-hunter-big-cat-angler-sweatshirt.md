@@ -1,5 +1,5 @@
 ---
-title: "River Giants Catfishing Hoodie, Catfish Hunter Hoodie, Big Cat Angler Fishing Gift for Dad Husband Grandpa, Christmas Birthday Gift"
+title: "River Giants Catfishing Hoodie (Back Print), Catfish Hunter Hoodie, Big Cat Angler Fishing Gift Dad Husband Grandpa, Christmas Birthday Gift"
 category: fishing
 product_type: hoodie
 list_price: 49.99

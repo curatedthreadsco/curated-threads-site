@@ -1,5 +1,5 @@
 ---
-title: "Mallard Duck Hunter Vintage Graphic Tee, Waterfowl Hunting Apparel"
+title: "Mallard Duck Hunter Vintage Graphic Tee | Waterfowl Hunting Apparel"
 category: hunting
 product_type: tee
 list_price: 28.99

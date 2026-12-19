@@ -1,5 +1,5 @@
 ---
-title: "Geometric Whitetail Buck Tee, Whitetail Deer Shirt, Nature Lover Gift for Dad, Outdoor Cabin Birthday Christmas Gift Idea"
+title: "Whitetail Buck Geometric Tee, Whitetail Deer shirt, Nature Lover Gift for Dad, Outdoor Cabin Birthday Christmas Gift Idea"
 category: hunting
 product_type: tee
 list_price: 28.99

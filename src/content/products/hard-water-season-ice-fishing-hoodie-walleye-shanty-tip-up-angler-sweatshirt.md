@@ -1,5 +1,5 @@
 ---
-title: "Hard Water Season Ice Fishing Hoodie, Walleye Shanty Hoodie, Tip Up Angler Gift for Dad Husband Grandpa, Christmas Birthday Gift"
+title: "Hard Water Season Ice Fishing Hoodie (Back Print), Walleye Shanty Hoodie, Tip Up Angler Gift for Dad Husband Grandpa,Christmas Birthday Gift"
 category: fishing
 product_type: hoodie
 list_price: 49.99

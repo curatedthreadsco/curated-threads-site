@@ -1,5 +1,5 @@
 ---
-title: "Rainbow Trout Hoodie, Drift Set Chaos Trout Fishing Hoodie, River Angler Gift for Dad Husband Grandpa, Christmas Birthday Gift"
+title: "Rainbow Trout Hoodie (Back Print), Drift Set Chaos Trout Fishing Hoodie, River Angler Gift for Dad Husband Grandpa, Christmas Birthday Gift"
 category: fishing
 product_type: hoodie
 list_price: 49.99

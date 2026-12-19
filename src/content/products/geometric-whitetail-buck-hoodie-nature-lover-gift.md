@@ -1,5 +1,5 @@
 ---
-title: "Geometric Whitetail Buck Hoodie, Minimalist Whitetail Deer Sweatshirt, Nature Lover Gift for Dad, Cabin Birthday Christmas Gift Idea"
+title: "Whitetail Buck Geometric Hoodie, Minimalist Whitetail Deer Sweatshirt, Nature Lover Gift for Dad, Cabin Birthday Christmas Gift Idea"
 category: hunting
 product_type: hoodie
 list_price: 49.99

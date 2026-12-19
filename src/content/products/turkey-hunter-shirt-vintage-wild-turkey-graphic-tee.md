@@ -1,5 +1,5 @@
 ---
-title: "Turkey Hunter Shirt, Vintage Wild Turkey Graphic Tee"
+title: "Turkey Hunter Shirt Men | Vintage Turkey Hunting Graphic Tee | Gift for Hunter Dad"
 category: hunting
 product_type: tee
 list_price: 28.99

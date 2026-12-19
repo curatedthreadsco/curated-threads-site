@@ -1,5 +1,5 @@
 ---
-title: "Born to Hunt Shirt, Coonhound Hunting Dog Tee, Walker Plott Black and Tan Hound Gift for Dad, Hunter Birthday Christmas Gift Idea"
+title: "Born to Hunt Shirt,  Hound Dog Hunting Tee, Walker Plott Black and Tan Hound Gift for Dad, Hunter Birthday Christmas Gift Idea"
 category: hunting
 product_type: tee
 list_price: 28.99

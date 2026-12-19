@@ -1,5 +1,5 @@
 ---
-title: "Tree Em Up Shirt (Back Print), Treeing Walker Coonhound Night Hunting Tee, Coon Hunter Gift for Dad, Houndsman Birthday Christmas Gift"
+title: "Tree Em Up Coon hunter Shirt (Back Print), Treeing Walker Coonhound Night Hunting Tee, Coon Hunter Gift for Dad,  Birthday Christmas Gift"
 category: hunting
 product_type: tee
 list_price: 28.99
